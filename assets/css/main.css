@@ -743,7 +743,8 @@ html[data-theme="dark"] .theme-toggle:hover {
    ========================================================= */
 
 /* My name */
-.publications-page .my-name {
+.publications-page .my-name,
+.company-name {
   color: #4f6d7a;
   font-weight: normal;
 }
@@ -755,7 +756,8 @@ html[data-theme="dark"] .theme-toggle:hover {
 }
 
 /* Dark mode */
-html[data-theme="dark"] .publications-page .my-name {
+html[data-theme="dark"] .publications-page .my-name,
+html[data-theme="dark"] .company-name {
   color: #9bb7c3;
 }
 
