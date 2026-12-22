@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Research · Jayanth Bhargav, Ph.D.</title>
+<meta name="description" content="Jayanth Bhargav, Applied Scientist at Amazon. Research on decision-making under uncertainty, machine learning and optimization.">
+<script>
+const systemTheme = matchMedia('(prefers-color-scheme: dark)');
+let preference;
+try { preference = localStorage.getItem('theme') } catch {}
+function theme(value) {
+  document.documentElement.dataset.theme = value || (systemTheme.matches ? 'dark' : 'light');
+  const button = document.querySelector('button');
+  if (button) {
+    const dark = document.documentElement.dataset.theme === 'dark';
+    button.title = button.ariaLabel = 'Switch to ' + (dark ? 'light' : 'dark') + ' mode';
+    button.querySelector('path').setAttribute('d',dark ? 'M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5M17 12a5 5 0 1 1-10 0 5 5 0 1 1 10 0' : 'M20 15A9 9 0 0 1 9 4a9 9 0 1 0 11 11Z');
+  }
+}
+theme(preference);
+systemTheme.onchange = () => theme(preference);
+</script>
+<link rel="stylesheet" href="../academic.css?v=8">
+</head><body id="top">
+<header>
+<nav><a href="../index.html">Home</a>
+<a href="../research/index.html" aria-current="page">Research</a>
+<a href="../publications/index.html">Publications</a>
+<a href="../services/index.html">Teaching &amp; Services</a></nav>
+<button aria-label="Change theme"><svg width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" fill="none"><path/></svg></button></header>
+<main><div style="padding:48px 0"><h1 class="page-title">Research</h1><p style="margin:0 0 24px;padding-left:20px;border-left:3px solid var(--accent)">I develop new models, algorithms, and theories that enable large-scale and multi-agent AI systems to selectively gather and process task-relevant information and make optimal decisions under constraints on time, computational resources, and communication. I draw innovative connections among several fields such as reinforcement learning, game theory, optimization, information theory, and machine learning to tackle these complex challenges.</p></div>
+<section><h2>Research Interests</h2><div><ul>
+<li><h3>Decision-Making under Uncertainty</h3>
+<p style="margin-top:6px;color:var(--ink)"><em>How can we extend the multi-armed bandit framework to support decision-making under uncertainty in multi-agent systems where agents receive limited feedback and have few opportunities to communicate or coordinate?</em></p>
+<p>I study multi-armed bandit problems in which agents learn from the outcomes of their own decisions. I am particularly interested in how agents can share what they learn so that each one can benefit from the others’ experience without having to repeat the same experiments.</p></li>
+<li><h3>Reinforcement Learning</h3>
+<p style="margin-top:6px;color:var(--ink)"><em>How can an agent learn when to cooperate, compete, or share information when the other agents are simultaneously learning and adapting their strategies?</em></p>
+<p>I study how agents learn to cooperate and compete in environments where each agent’s actions affect what the others observe. In our <a href="https://jayanthbhargav.github.io/publications/AdverSAR_Poster.pdf">work on cooperative navigation</a>, we explored how a team of agents can coordinate when the messages they exchange may be misleading.</p></li>
+<li><h3>Resource-Constrained and Task-Oriented Decision-Making</h3>
+<p style="margin-top:6px;color:var(--ink)"><em>If only a handful of sensors can be activated at a time, which measurements would most reduce the risk of making a costly decision?</em></p>
+<p>I develop algorithms that select information according to the decisions it will inform. In our <a href="https://ieeexplore.ieee.org/document/11673078">work on hypothesis testing</a>, we account for the fact that different errors carry different costs. In maritime surveillance, for example, overlooking a potential threat can have far more serious consequences than raising a false alarm.</p></li>
+<li><h3>Optimization for Online Learning</h3>
+<p style="margin-top:6px;color:var(--ink)"><em>How can agents learn meaningful representations of their environment online while simultaneously learning policies for the tasks they perform?</em></p>
+<p>I study how agents can update their understanding of an environment as they interact with it. In our <a href="https://proceedings.mlr.press/v267/ahmed25a.html">ICML paper</a>, we developed an online optimization method for learning representations that capture how states are connected and established conditions under which the method converges.</p></li>
+<li><h3>Game-Theoretic Decision-Making</h3>
+<p style="margin-top:6px;color:var(--ink)"><em>Can we design incentives that lead thousands of agents, each acting on local information and in its own interest, to allocate shared resources nearly as efficiently as a centralized planner?</em></p>
+<p>I use game theory to study how agents allocate limited resources and coordinate their decisions. In our <a href="https://arxiv.org/abs/2603.17335">work on target coverage</a>, we studied how agents can decide which targets to cover and whom to communicate with when each agent can exchange information with only a few others.</p></li>
+</ul><a class="links" href="../publications/index.html">All publications →</a></div></section>
+<section><h2>AI for National Security</h2><div><p>I have been fortunate to work on several research projects aimed at advancing the foundations and applications of Artificial Intelligence (AI) for national security. I developed novel solutions leveraging advanced AI and Machine Learning (ML) techniques to enhance battlespace situational awareness, enable early warning and automated threat identification, and improve the resilience of autonomous surveillance and intrusion detection systems in complex and adversarial environments. My research also addressed fundamental challenges in intelligent sensor resource management, multimodal information acquisition, and distributed decision-making under uncertainty. These research efforts have been supported by programs of the U.S. Office of Naval Research (ONR), the National Science Foundation (NSF), the National Aeronautics and Space Administration (NASA), the U.S. Department of Energy (DOE), and the Army Research Office (ARO).</p></div></section>
+</main>
+<footer>© Jayanth Bhargav<a href="#top">Back to top ↑</a></footer>
+<script>
+theme(preference);
+document.querySelector('button').onclick = () => {
+  preference = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+  theme(preference);
+  try { localStorage.setItem('theme', preference) } catch {}
+};
+</script></body></html>

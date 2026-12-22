@@ -47,7 +47,10 @@ tr+tr .date+td{border:0}
 footer,nav{font-size:13px}
 }
 body{overflow-wrap:anywhere}
-@media(max-width:360px){
-nav{font-size:12px;gap:8px}
+@media(max-width:475px){
+nav{gap:10px;font-size:13px}
 header button{width:34px;height:34px}
+}
+@media(max-width:420px){
+nav{display:grid;grid-template-columns:auto auto;gap:8px 24px;font-size:14px}
 }
