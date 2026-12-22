@@ -47,3 +47,7 @@ tr+tr .date+td{border:0}
 footer,nav{font-size:13px}
 }
 body{overflow-wrap:anywhere}
+@media(max-width:360px){
+nav{font-size:12px;gap:8px}
+header button{width:34px;height:34px}
+}
