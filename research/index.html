@@ -34,8 +34,8 @@ systemTheme.onchange = () => theme(preference);
 </div>
 <section><h2>Research Areas</h2><div><ul>
 <li><h3>Decision-Making under Uncertainty</h3>
-<p style="margin-top:6px;color:var(--ink)"><em>How can we extend the multi-armed bandit framework to support decision-making under uncertainty in multi-agent systems where agents receive limited feedback and have few opportunities to communicate or coordinate?</em></p>
-<p>I study multi-armed bandit problems in which agents learn from the outcomes of their own decisions. I am particularly interested in how agents can share what they learn so that each one can benefit from the others’ experience without having to repeat the same experiments.</p></li>
+<p style="margin-top:6px;color:var(--ink)"><em>How can a team of agents learn what to monitor and whom to communicate with when feedback is limited and an adversary can move the targets?</em></p>
+<p>In our work on <a href="https://arxiv.org/abs/2603.17335">distributed equilibrium-seeking in target coverage games</a>, we developed a distributed bandit algorithm that lets each sensing agent choose where to point its sensor and which other agents to coordinate with under a limited communication budget. We proved that the team’s sensing strategies converge to an approximate Nash equilibrium, even when the adversary can reposition targets in response to the team’s actions.</p></li>
 <li><h3>Reinforcement Learning</h3>
 <p style="margin-top:6px;color:var(--ink)"><em>How can an agent learn when to cooperate, compete, or share information when the other agents are simultaneously learning and adapting their strategies?</em></p>
 <p>I study how agents learn to cooperate and compete in environments where each agent’s actions affect what the others observe. In our <a href="https://jayanthbhargav.github.io/publications/AdverSAR_Poster.pdf">work on cooperative navigation</a>, we explored how a team of agents can coordinate when the messages they exchange may be misleading.</p></li>
@@ -46,8 +46,8 @@ systemTheme.onchange = () => theme(preference);
 <p style="margin-top:6px;color:var(--ink)"><em>How can agents learn meaningful representations of their environment online while simultaneously learning policies for the tasks they perform?</em></p>
 <p>I study how agents can update their understanding of an environment as they interact with it. In our <a href="https://proceedings.mlr.press/v267/ahmed25a.html">ICML paper</a>, we developed an online optimization method for learning representations that capture how states are connected and established conditions under which the method converges.</p></li>
 <li><h3>Game-Theoretic Decision-Making</h3>
-<p style="margin-top:6px;color:var(--ink)"><em>Can we design incentives that lead thousands of agents, each acting on local information and in its own interest, to allocate shared resources nearly as efficiently as a centralized planner?</em></p>
-<p>I use game theory to study how agents allocate limited resources and coordinate their decisions. In our <a href="https://arxiv.org/abs/2603.17335">work on target coverage</a>, we studied how agents can decide which targets to cover and whom to communicate with when each agent can exchange information with only a few others.</p></li>
+<p style="margin-top:6px;color:var(--ink)"><em>How should a defender schedule sensors against a strategic intruder when the sensors’ detection probabilities are unknown?</em></p>
+<p>In our <a href="https://proceedings.mlr.press/v283/bhargav25a.html">L4DC 2025 paper on sensor scheduling</a>, we modeled intrusion detection as a two-player zero-sum game. The defender chooses how to orient the sensors, while the intruder chooses a path to evade detection. For known sensor models, we developed a distributed algorithm that converges to a Nash equilibrium. When the models are unknown, our online algorithms learn from the outcomes of the chosen sensor orientations alone. We established order-optimal regret bounds for this limited-feedback setting.</p></li>
 </ul><a class="links" href="../publications/index.html">All publications →</a></div></section>
 </main>
 <footer>© Jayanth Bhargav<a href="#top">Back to top ↑</a></footer>
