@@ -11,7 +11,7 @@ nav a,.brand{text-decoration:none;color:var(--muted)}
 a:hover,[aria-current]{text-decoration:underline;color:var(--accent)}
 button{background:none;border:1px solid var(--line);border-radius:50%;width:40px;height:40px;display:grid;place-items:center;cursor:pointer}
 button:hover{border-color:currentColor}
-h1,h2,h3{font:normal 1.13em/1.22 Georgia,serif;margin:0;text-wrap:balance}
+h1,h2{font:normal 1.13em/1.22 Georgia,serif;margin:0;text-wrap:balance}
 h1{font-size:clamp(40px,5.4vw,72px);letter-spacing:-.045em;margin:12px 0 22px}
 h2{font-size:30px;letter-spacing:-.025em}
 .hero{display:grid;grid-template-columns:1fr 31%;gap:7%;align-items:center;padding:68px 0}
@@ -25,8 +25,8 @@ ul{list-style:none;padding:0}
 li+li,tr+tr td{border-top:1px solid var(--line)}
 li{padding:16px 0}li:first-child{padding-top:0}li:last-child{padding-bottom:0}
 li p,td,li{font-size:16px;color:var(--muted)}
-li strong,b{color:var(--ink);font-weight:600}
-h3{font-size:23px;margin-bottom:6px}
+li strong,b,h3{color:var(--ink);font-weight:600}
+h3{font-size:inherit;line-height:1.5;margin:0 0 4px}
 table{width:100%;border-collapse:collapse}
 td{vertical-align:top;padding:14px 0}
 tr:first-child td{padding-top:0}
