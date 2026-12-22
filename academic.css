@@ -11,9 +11,7 @@ a:hover,[aria-current]{text-decoration:underline;color:var(--accent)}
 button{background:none;border:1px solid var(--line);border-radius:50%;width:40px;height:40px;display:grid;place-items:center;cursor:pointer}
 button:hover{border-color:currentColor}
 h1,h2{font:normal 1.13em/1.22 Georgia,serif;margin:0;text-wrap:balance}
-h1{font-size:clamp(38px,5.1vw,61px);letter-spacing:-.045em;margin:12px 0 22px}
-h1 .degree{font-size:.8em;white-space:nowrap}
-.page-title{font-size:clamp(35px,4.75vw,63px)}
+h1{font-size:clamp(30.4px,4.08vw,48.8px);letter-spacing:-.045em;margin:12px 0 22px}
 h2{font-size:30px;letter-spacing:-.025em}
 .hero{display:grid;grid-template-columns:1fr 31%;gap:7%;align-items:center;padding:68px 0}
 img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:5px;display:block}
@@ -38,7 +36,7 @@ footer{border-top:1px solid var(--line)}
 header{gap:8px;padding:16px 0}
 nav{gap:clamp(10px,4vw,22px)}
 header button{flex:none}
-.hero h1{font-size:clamp(28px,9vw,58px)}
+h1{font-size:clamp(22.4px,7.2vw,46.4px)}
 .hero,section{display:flex;flex-direction:column;align-items:stretch;gap:20px;padding:28px 0}
 img{order:-1;width:132px;border-radius:50%}
 body{font-size:16px}
