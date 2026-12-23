@@ -2,8 +2,8 @@
 <html lang="en"><head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Research · Jayanth Bhargav, Ph.D.</title>
-<meta name="description" content="Jayanth Bhargav, Applied Scientist at Amazon. Research on decision-making under uncertainty, machine learning and optimization.">
+<title>Research Vision · Jayanth Bhargav, Ph.D.</title>
+<meta name="description" content="Jayanth Bhargav’s research on resource efficiency, resilience to attacks, and safe, trustworthy decision-making in autonomous systems.">
 <script>
 const systemTheme = matchMedia('(prefers-color-scheme: dark)');
 let preference;
@@ -28,26 +28,32 @@ systemTheme.onchange = () => theme(preference);
 <a href="../publications/index.html">Publications</a>
 <a href="../services/index.html">Teaching &amp; Services</a></nav>
 <button aria-label="Change theme"><svg width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.7" fill="none"><path/></svg></button></header>
-<main><div style="padding:48px 0"><h1 class="page-title">Research</h1>
-<p>I develop new models, algorithms, and theories that enable large-scale and multi-agent AI systems to selectively gather and process task-relevant information and make optimal decisions under constraints on time, computational resources, and communication. I draw innovative connections among several fields such as reinforcement learning, game theory, optimization, information theory, and machine learning to tackle these complex challenges.</p>
+<main>
+<div style="padding:48px 0">
+<h1 class="page-title">Research Vision</h1>
+<p>I develop new models, algorithms, and theories that enable large-scale systems with autonomous AI agents to selectively gather and process task-relevant information and make optimal decisions under constraints on time, computational resources, and communication. I draw innovative connections among several fields such as reinforcement learning, game theory, optimization, information theory, and machine learning to tackle these complex challenges.</p>
+<p>My goal is to make autonomous AI agents more efficient in their use of resources, resilient to attacks, and trustworthy in the decisions they make.</p>
+<p><strong>Resource Efficiency</strong><br>Autonomous systems usually have access to far more data and signals than they can realistically collect, process, or store. A surveillance network, for example, may have thousands of sensors, cameras, and microphones, but using all of them at once would exhaust its energy, computing power, and communication capacity. As AI grows larger, meeting its need for computing power is getting harder, and many AI agents run on small devices such as drones and mobile phones, where compute resources cannot simply be scaled up. I develop methods that let an AI agent choose only the most valuable sources of information, so it stays accurate while using a fraction of the data, energy, and computing power.</p>
+<p><strong>Attack Resilience</strong><br>Autonomous systems are increasingly targeted by intelligent attackers who manipulate incoming data and signals, jam their communications, or try to fool their sensors. Systems that guard naval fleets, airports, and electric power grids, or that coordinate teams of robots and drones, must keep working even when someone is actively working against them, when communication is unreliable, or when no human authority is in charge. I develop methods to help AI agents stay resilient under these conditions, drawing on game theory (the study of strategic interactions between competing decision-makers) to anticipate and defend against an opponent's moves.</p>
+<p><strong>Safe and Trustworthy</strong><br>Millions of consumers worldwide rely on AI via chatbots or voice assistants for information and guidance in their daily lives. My goal is to ensure that the predictions these systems make and the information they provide remain accurate and grounded in reliable evidence. I develop algorithms and frameworks for training autonomous AI agents to account for the different costs of errors. I also work on establishing formal performance certificates for these algorithms and developing verification frameworks to assess whether they meet specified safety and reliability requirements.</p>
 <p>I have been fortunate to work on several research projects aimed at advancing the foundations and applications of Artificial Intelligence (AI) for national security during my Ph.D. As part of the <a href="https://engineering.purdue.edu/ICON/Research/projects/threat-and-situational-understanding-with-networked-online-machine-intelligence-tsunomi">TSUNOMI</a> program, I developed novel solutions leveraging advanced AI and Machine Learning (ML) techniques to enhance battlespace situational awareness, enable early warning and automated threat identification, and improve the resilience of autonomous surveillance and intrusion detection systems in complex and adversarial environments. My research also addressed fundamental challenges in intelligent sensor resource management, multimodal information acquisition, and distributed decision-making under uncertainty. These research efforts have been supported by programs of the U.S. Office of Naval Research (ONR), the National Science Foundation (NSF), the National Aeronautics and Space Administration (NASA), the U.S. Department of Energy (DOE), and the Army Research Office (ARO).</p>
 </div>
-<section><h2>Research Areas</h2><div><ul>
+<section><h2>Research Themes</h2><div><ul>
 <li><h3>Decision-Making under Uncertainty</h3>
-<p style="margin-top:6px;color:var(--ink)"><em>How should an AI system weigh the value of gathering more information against the cost of delaying a decision?</em></p>
-<p style="margin-top:10px">In our work on <a href="https://arxiv.org/abs/2603.17335">distributed target coverage ↗</a>, we develop a framework that lets sensors learn where to look and whom to communicate with as targets move.</p></li>
+<p style="margin-top:6px;color:var(--ink)"><em>How can a group of autonomous AI agents coordinate over limited communication links to achieve a common goal in an adversarial environment?</em></p>
+<p style="margin-top:10px">In our work on <a href="https://arxiv.org/abs/2603.17335">distributed target coverage ↗</a>, we develop a distributed bandit algorithm that lets each agent choose its sensing direction and communication partners. We show that the resulting strategies converge to an approximate Nash equilibrium.</p></li>
 <li><h3>Reinforcement Learning</h3>
-<p style="margin-top:6px;color:var(--ink)"><em>How can agents learn from experience when the consequences of their actions may only become clear much later?</em></p>
-<p style="margin-top:10px">In our work on <a href="https://jayanthbhargav.github.io/publications/AdverSAR_Poster.pdf">cooperative navigation ↗</a>, we develop a framework that helps agents navigate together even when they receive misleading messages.</p></li>
+<p style="margin-top:6px;color:var(--ink)"><em>How can agents learn from experience when to rely on the data and signals they collect and when to trust information from others?</em></p>
+<p style="margin-top:10px">In our work on <a href="https://jayanthbhargav.github.io/publications/AdverSAR_Poster.pdf">cooperative navigation ↗</a>, we use an autoencoder trained on uncorrupted messages to flag anomalies. In traffic simulations with noisy communication, AdverSAR increased the fraction of collision-free episodes over the baseline.</p></li>
 <li><h3>Resource-Constrained and Task-Oriented Decision-Making</h3>
-<p style="margin-top:6px;color:var(--ink)"><em>How can AI systems decide where to spend limited time and computing power to achieve a specific goal?</em></p>
-<p style="margin-top:10px">In our work on <a href="https://ieeexplore.ieee.org/document/11673078">hypothesis testing ↗</a>, we show how the cost of different mistakes shapes which sensors to use.</p></li>
+<p style="margin-top:6px;color:var(--ink)"><em>How should an AI agent decide which information is worth gathering when resources are limited and the consequences of mistakes vary?</em></p>
+<p style="margin-top:10px">In our work on <a href="https://ieeexplore.ieee.org/document/11673078">hypothesis testing ↗</a>, we develop greedy algorithms for selecting sources that limit the worst-case penalty for misclassification, even if some selected sources fail.</p></li>
 <li><h3>Optimization for Online Learning</h3>
-<p style="margin-top:6px;color:var(--ink)"><em>How can learning algorithms adapt to changing conditions without losing what they’ve learned from past experience?</em></p>
-<p style="margin-top:10px">In our work on <a href="https://proceedings.mlr.press/v267/ahmed25a.html">online representation learning ↗</a>, we develop a method that lets agents learn the structure of their environment as they learn to act in it.</p></li>
+<p style="margin-top:6px;color:var(--ink)"><em>How can an agent learn a useful representation of its environment when its own decisions shape the data and signals it receives?</em></p>
+<p style="margin-top:10px">In our work on <a href="https://proceedings.mlr.press/v267/ahmed25a.html">online representation learning ↗</a>, we use the graph Laplacian to learn features of the environment from state transitions while the agent updates its policy. We establish convergence guarantees for the representation under assumptions that limit how quickly the policy changes.</p></li>
 <li><h3>Game-Theoretic Decision-Making</h3>
-<p style="margin-top:6px;color:var(--ink)"><em>How should agents choose a strategy when others can anticipate their decisions and adapt in response?</em></p>
-<p style="margin-top:10px">In our work on <a href="https://proceedings.mlr.press/v283/bhargav25a.html">sensor scheduling ↗</a>, we use game theory to schedule sensors even when their detection rates are unknown.</p></li>
+<p style="margin-top:6px;color:var(--ink)"><em>How can we make strategic decisions when our actions affect the choices of others and the outcomes of those choices are uncertain?</em></p>
+<p style="margin-top:10px">In our work on <a href="https://proceedings.mlr.press/v283/bhargav25a.html">sensor scheduling ↗</a>, we model intrusion detection as a zero-sum game. When sensor models are unknown, our algorithms use feedback from the chosen sensor orientations to estimate equilibrium strategies, with provable bounds on regret.</p></li>
 </ul><a class="links" href="../publications/index.html">All publications →</a></div></section>
 </main>
 <footer>© Jayanth Bhargav<a href="#top">Back to top ↑</a></footer>
