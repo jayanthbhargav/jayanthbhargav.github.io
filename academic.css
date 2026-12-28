@@ -21,6 +21,7 @@ small{display:block;margin-bottom:22px;font-size:14px;letter-spacing:.1em;text-t
 .links{flex-wrap:wrap;gap:9px 21px;font-size:15px;font-weight:550;margin-top:24px}
 section{display:grid;grid-template-columns:26% 1fr;gap:5%;border-top:1px solid var(--line);padding:38px 0}
 p,ul{margin:0}p+p{margin-top:14px}
+main :is(div,li)>p{ text-align:justify; -webkit-hyphens:auto; hyphens:auto; hyphenate-limit-chars:8 3 3 }
 ul{list-style:none;padding:0}
 li+li,tr+tr td{border-top:1px solid var(--line)}
 li{padding:16px 0}li:first-child{padding-top:0}li:last-child{padding-bottom:0}
