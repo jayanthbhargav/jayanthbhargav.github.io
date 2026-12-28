@@ -26,6 +26,7 @@ li+li,tr+tr td{border-top:1px solid var(--line)}
 li{padding:16px 0}li:first-child{padding-top:0}li:last-child{padding-bottom:0}
 li p,td,li{font-size:16px;color:var(--muted)}
 li strong,b,h3{color:var(--ink);font-weight:600}
+.author-self{color:var(--accent);font-weight:600;white-space:nowrap}
 h3{font-size:inherit;line-height:1.5;margin:0 0 4px}
 table{width:100%;border-collapse:collapse}
 td{vertical-align:top;padding:14px 0}
